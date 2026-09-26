@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Clue Photo Resizer</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --primary-light: #dbeafe;
+            --bg: #0f172a;
+            --surface: #1e293b;
+            --surface-card: #334155;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --accent: #38bdf8;
+            --success: #10b981;
+        }
+
+        @media (prefers-color-scheme: light) {
+            :root {
+                --primary: #2563eb;
+                --primary-dark: #1e40af;
+                --primary-light: #eff6ff;
+                --bg: #f8fafc;
+                --surface: #ffffff;
+                --surface-card: #f1f5f9;
+                --text-main: #0f172a;
+                --text-muted: #64748b;
+                --border: #e2e8f0;
+                --accent: #0284c7;
+                --success: #059669;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.65;
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3a8a, #0f172a);
+            color: #ffffff;
+            padding: 48px 20px;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .app-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.12);
+            padding: 6px 14px;
+            border-radius: 9999px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .effective-date {
+            color: #93c5fd;
+            font-size: 14px;
+        }
+
+        main {
+            max-width: 840px;
+            margin: 32px auto;
+            padding: 0 20px 60px;
+        }
+
+        .card {
+            background-color: var(--surface);
+            border-radius: 16px;
+            padding: 28px;
+            margin-bottom: 24px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 2px solid var(--primary-light);
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin: 18px 0 8px;
+            color: var(--text-main);
+        }
+
+        p {
+            margin-bottom: 14px;
+            color: var(--text-main);
+            font-size: 15px;
+        }
+
+        ul {
+            margin: 12px 0 16px 24px;
+            color: var(--text-main);
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 14.5px;
+        }
+
+        .highlight-box {
+            background-color: var(--surface-card);
+            border-left: 4px solid var(--primary);
+            padding: 16px;
+            border-radius: 8px;
+            margin: 16px 0;
+        }
+
+        .highlight-box strong {
+            color: var(--accent);
+        }
+
+        .badge-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .badge-card {
+            background-color: var(--surface-card);
+            border-radius: 12px;
+            padding: 16px;
+            border: 1px solid var(--border);
+        }
+
+        .badge-card h4 {
+            font-size: 15px;
+            margin-bottom: 6px;
+            color: var(--accent);
+        }
+
+        .badge-card p {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 14px;
+        }
+
+        th, td {
+            padding: 12px 14px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background-color: var(--surface-card);
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: underline;
+        }
+
+        a:hover {
+            color: var(--primary-dark);
+        }
+
+        footer {
+            text-align: center;
+            padding: 32px 20px;
+            color: var(--text-muted);
+            font-size: 13px;
+            border-top: 1px solid var(--border);
+            background-color: var(--surface);
+        }
+
+        .contact-email {
+            font-family: monospace;
+            background: var(--surface-card);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <div class="app-badge">📱 Official Privacy Policy</div>
+        <h1>Clue Photo Resizer</h1>
+        <p class="effective-date">Package: <code>com.cluetech.clueaiphotoresizer</code> • Last Updated: September 26, 2026</p>
+    </div>
+</header>
+
+<main>
+    <!-- Summary Card -->
+    <div class="card">
+        <h2>🛡️ Privacy Highlights at a Glance</h2>
+        <p>Your privacy is our utmost priority. <strong>Clue Photo Resizer</strong> is designed with a strict privacy-first architecture:</p>
+        
+        <div class="badge-grid">
+            <div class="badge-card">
+                <h4>🔒 Local-First Processing</h4>
+                <p>Standard resizing, cropping, and format conversions occur 100% locally on your Android device.</p>
+            </div>
+            <div class="badge-card">
+                <h4>✨ In-Memory Cloud AI</h4>
+                <p>When using AI enhancement, images are processed in-memory and deleted immediately after delivery.</p>
+            </div>
+            <div class="badge-card">
+                <h4>🚫 Zero Photo Archiving</h4>
+                <p>We never store, sell, train public AI models on, or archive your personal photos on our servers.</p>
+            </div>
+            <div class="badge-card">
+                <h4>💳 Secure Google Billing</h4>
+                <p>All in-app purchases and subscriptions are handled securely via official Google Play Billing APIs.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Introduction -->
+    <div class="card">
+        <h2>1. Introduction</h2>
+        <p>Welcome to <strong>Clue Photo Resizer</strong> ("we", "our", or "us"). This Privacy Policy explains how we collect, use, process, and protect your information when you use the Clue Photo Resizer mobile application on Android.</p>
+        <p>By downloading, installing, or using Clue Photo Resizer, you agree to the collection and use of information in accordance with this policy. If you do not agree with any part of this policy, please do not use our application.</p>
+    </div>
+
+    <!-- 2. Data We Collect and How We Use It -->
+    <div class="card">
+        <h2>2. Data Collection & Processing</h2>
+
+        <h3>A. Your Photos and Images</h3>
+        <ul>
+            <li><strong>Local Photo Editing & Resizing:</strong> Standard image scaling, compression, pixel dimension adjustment, aspect ratio cropping, and file format conversions (JPEG, PNG, WEBP) are executed strictly on your local device CPU/GPU. These images never leave your phone.</li>
+            <li><strong>Cloud AI Photo Enhancement (Optional):</strong> When you choose to use our optional AI super-resolution and clarity enhancement features, the selected image is transmitted over secure HTTPS (TLS 1.3) encryption to our dedicated API server. The image is processed exclusively in transient RAM memory to enhance quality and is immediately purged from temporary buffers once the enhanced image is returned to your device. We do <strong>not</strong> retain or store copies of your photos.</li>
+        </ul>
+
+        <div class="highlight-box">
+            <strong>Photo Privacy Guarantee:</strong> Your uploaded photos are never saved to permanent disk storage on our servers, never shared with third parties, and never used to train public machine learning datasets.
+        </div>
+
+        <h3>B. Camera Permission (<code>android.permission.CAMERA</code>)</h3>
+        <p>The app requests camera access exclusively when you tap the "Take Photo" button to capture an image for immediate resizing or editing. Camera access is strictly user-initiated, operates in real-time, and never captures images or video in the background.</p>
+
+        <h3>C. Device Storage & Media Access</h3>
+        <p>Clue Photo Resizer utilizes modern Android Photo Picker APIs and the system <code>MediaStore</code> (Scoped Storage) to allow you to select photos and save resized images to your device's <code>Pictures/Clue Photo Resizer</code> folder. The app only accesses files you explicitly pick.</p>
+
+        <h3>D. Anonymous Client Identifier</h3>
+        <p>To manage free tier daily AI enhancement credits (e.g., 3 free AI enhancements per day) and prevent service abuse without requiring you to create an account or provide personal email addresses, the app generates a random, anonymous UUID stored locally in your device's private app storage.</p>
+    </div>
+
+    <!-- 3. Third-Party Services & Monetization -->
+    <div class="card">
+        <h2>3. Third-Party Services & Monetization</h2>
+        <p>We integrate trusted third-party SDKs that may collect technical information in compliance with Google Play Developer Program policies:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Service Provider</th>
+                    <th>Purpose</th>
+                    <th>Data Handled</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Google Play Billing</strong></td>
+                    <td>In-app purchases ("Remove Ads" & Pro Subscriptions)</td>
+                    <td>Purchase tokens, transaction identifiers, and order status via encrypted Google Play APIs.</td>
+                </tr>
+                <tr>
+                    <td><strong>Google AdMob (Mobile Ads)</strong></td>
+                    <td>Banner, Interstitial, and Rewarded Ads for free users</td>
+                    <td>Device advertising identifier (AAID), diagnostic metrics, and ad interaction signals.</td>
+                </tr>
+                <tr>
+                    <td><strong>Android Jetpack & OS Services</strong></td>
+                    <td>Core application lifecycle & local database</td>
+                    <td>Local Room database storage for your editing history (stored 100% on your device).</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Ad Removal & Pro Upgrade</h3>
+        <p>Users who purchase the "Remove Ads" one-time product or subscribe to Pro enjoy an entirely ad-free experience. Upon successful purchase confirmation, all AdMob banner, interstitial, and promotional ad requests are completely disabled.</p>
+    </div>
+
+    <!-- 4. Data Retention & Deletion -->
+    <div class="card">
+        <h2>4. Data Retention & User Control</h2>
+        <ul>
+            <li><strong>Local Edit History:</strong> Your saved resize history is stored locally in an on-device SQLite/Room database. You can clear this history anytime in the app under <em>History &rarr; Clear All</em>.</li>
+            <li><strong>Complete Data Erasure:</strong> Because we do not maintain user accounts or cloud photo libraries, uninstalling the app or clearing the app data via Android Settings instantly deletes all local preferences, client identifiers, and cached thumbnails from your device.</li>
+        </ul>
+    </div>
+
+    <!-- 5. Security Measures -->
+    <div class="card">
+        <h2>5. Information Security</h2>
+        <p>We employ industry-standard security protocols to protect data during transmission and processing:</p>
+        <ul>
+            <li>All network communications between the app and our AI processing engine are encrypted using Transport Layer Security (TLS 1.2 / TLS 1.3).</li>
+            <li>Server-side receipt verification uses cryptographically signed purchase tokens verified directly with Google Play developer endpoints.</li>
+        </ul>
+    </div>
+
+    <!-- 6. Children's Privacy -->
+    <div class="card">
+        <h2>6. Children's Privacy (COPPA Compliance)</h2>
+        <p>Our application is not directed toward children under the age of 13. We do not knowingly collect or solicit personally identifiable information from children. If we discover that a child under 13 has provided personal information, we will immediately take steps to remove such information.</p>
+    </div>
+
+    <!-- 7. Changes to This Policy -->
+    <div class="card">
+        <h2>7. Updates to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy periodically to reflect app enhancements or legal obligations. When changes occur, the updated policy will be published within the app and on this webpage with a revised "Last Updated" timestamp.</p>
+    </div>
+
+    <!-- 8. Contact Us -->
+    <div class="card">
+        <h2>8. Contact & Developer Information</h2>
+        <p>If you have any questions, concerns, or feedback regarding this Privacy Policy or our data practices, please contact us:</p>
+        <ul>
+            <li><strong>Developer:</strong> Clue Tech Team</li>
+            <li><strong>Email:</strong> <span class="contact-email">tanaji.bhapkar07@gmail.com</span></li>
+            <li><strong>Application:</strong> Clue Photo Resizer (<code>com.cluetech.clueaiphotoresizer</code>)</li>
+        </ul>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2026 Clue Photo Resizer. All rights reserved.</p>
+    <p>Compliant with Google Play Developer Program Policies and General Data Protection Regulations.</p>
+</footer>
+
+</body>
+</html>
