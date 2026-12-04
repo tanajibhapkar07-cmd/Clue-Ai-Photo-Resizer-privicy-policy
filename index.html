@@ -1,377 +1,590 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official Privacy Policy for Clue Photo Resizer by ClueTech Technology / NAMO CONSTRUCTIONS.">
     <title>Privacy Policy - Clue Photo Resizer</title>
     <style>
         :root {
             --primary: #2563eb;
-            --primary-dark: #1d4ed8;
             --primary-light: #dbeafe;
-            --bg: #0f172a;
-            --surface: #1e293b;
-            --surface-card: #334155;
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --border: #334155;
-            --accent: #38bdf8;
-            --success: #10b981;
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --surface-card: #eff6ff;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --accent: #0284c7;
         }
 
-        @media (prefers-color-scheme: light) {
+        @media (prefers-color-scheme: dark) {
             :root {
-                --primary: #2563eb;
-                --primary-dark: #1e40af;
-                --primary-light: #eff6ff;
-                --bg: #f8fafc;
-                --surface: #ffffff;
-                --surface-card: #f1f5f9;
-                --text-main: #0f172a;
-                --text-muted: #64748b;
-                --border: #e2e8f0;
-                --accent: #0284c7;
-                --success: #059669;
+                --primary: #60a5fa;
+                --primary-light: #1e3a8a;
+                --bg: #0f172a;
+                --surface: #1e293b;
+                --surface-card: #334155;
+                --text-main: #f8fafc;
+                --text-muted: #cbd5e1;
+                --border: #475569;
+                --accent: #7dd3fc;
             }
         }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg);
             color: var(--text-main);
-            line-height: 1.65;
-            padding: 0;
-            margin: 0;
+            line-height: 1.7;
         }
 
         header {
             background: linear-gradient(135deg, #1e3a8a, #0f172a);
-            color: #ffffff;
+            color: #fff;
             padding: 48px 20px;
             text-align: center;
-            border-bottom: 1px solid var(--border);
         }
 
-        .header-content {
-            max-width: 800px;
-            margin: 0 auto;
-        }
+        .header-content { max-width: 850px; margin: auto; }
 
         .app-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(255, 255, 255, 0.12);
+            display: inline-block;
+            background: rgba(255,255,255,.12);
             padding: 6px 14px;
-            border-radius: 9999px;
+            border-radius: 999px;
             font-size: 13px;
-            font-weight: 600;
-            letter-spacing: 0.5px;
             margin-bottom: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.2);
         }
 
-        h1 {
-            font-size: 32px;
-            font-weight: 800;
-            margin-bottom: 12px;
-            letter-spacing: -0.5px;
-        }
+        h1 { font-size: clamp(26px, 5vw, 36px); margin-bottom: 12px; }
 
-        .effective-date {
-            color: #93c5fd;
-            font-size: 14px;
-        }
+        .effective-date { color: #bfdbfe; font-size: 14px; }
 
         main {
-            max-width: 840px;
+            max-width: 900px;
             margin: 32px auto;
-            padding: 0 20px 60px;
+            padding: 0 18px 50px;
         }
 
         .card {
-            background-color: var(--surface);
-            border-radius: 16px;
-            padding: 28px;
-            margin-bottom: 24px;
+            background: var(--surface);
             border: 1px solid var(--border);
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            border-radius: 16px;
+            padding: 26px;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 12px rgba(0,0,0,.05);
         }
 
         h2 {
-            font-size: 20px;
-            font-weight: 700;
             color: var(--primary);
+            font-size: 20px;
             margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
+            padding-bottom: 9px;
             border-bottom: 2px solid var(--primary-light);
-            padding-bottom: 8px;
         }
 
-        h3 {
-            font-size: 16px;
-            font-weight: 600;
-            margin: 18px 0 8px;
-            color: var(--text-main);
-        }
+        h3 { font-size: 16px; margin: 20px 0 8px; }
 
-        p {
-            margin-bottom: 14px;
-            color: var(--text-main);
-            font-size: 15px;
-        }
+        p { margin-bottom: 13px; font-size: 15px; }
 
-        ul {
-            margin: 12px 0 16px 24px;
-            color: var(--text-main);
-        }
+        ul { margin: 10px 0 16px 22px; }
 
-        li {
-            margin-bottom: 8px;
-            font-size: 14.5px;
-        }
+        li { margin-bottom: 9px; font-size: 14.5px; }
 
-        .highlight-box {
-            background-color: var(--surface-card);
+        a { color: var(--accent); overflow-wrap: anywhere; }
+
+        .highlight {
+            background: var(--surface-card);
             border-left: 4px solid var(--primary);
             padding: 16px;
             border-radius: 8px;
             margin: 16px 0;
         }
 
-        .highlight-box strong {
-            color: var(--accent);
-        }
-
-        .badge-grid {
+        .summary-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 16px;
-            margin: 20px 0;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 14px;
+            margin-top: 18px;
         }
 
-        .badge-card {
-            background-color: var(--surface-card);
-            border-radius: 12px;
-            padding: 16px;
+        .summary-item {
+            background: var(--surface-card);
             border: 1px solid var(--border);
+            padding: 16px;
+            border-radius: 12px;
         }
 
-        .badge-card h4 {
-            font-size: 15px;
-            margin-bottom: 6px;
+        .summary-item h3 {
             color: var(--accent);
+            margin: 0 0 7px;
         }
 
-        .badge-card p {
-            font-size: 13px;
+        .summary-item p {
             color: var(--text-muted);
-            margin-bottom: 0;
+            margin: 0;
+            font-size: 13.5px;
         }
+
+        .table-wrap { overflow-x: auto; margin: 16px 0; }
 
         table {
             width: 100%;
+            min-width: 600px;
             border-collapse: collapse;
-            margin: 16px 0;
             font-size: 14px;
         }
 
         th, td {
-            padding: 12px 14px;
+            padding: 12px;
             text-align: left;
             border-bottom: 1px solid var(--border);
+            vertical-align: top;
         }
 
-        th {
-            background-color: var(--surface-card);
-            font-weight: 600;
-            color: var(--text-main);
-        }
+        th { background: var(--surface-card); }
 
-        a {
-            color: var(--primary);
-            text-decoration: underline;
-        }
-
-        a:hover {
-            color: var(--primary-dark);
+        code {
+            overflow-wrap: anywhere;
+            font-size: .92em;
         }
 
         footer {
             text-align: center;
-            padding: 32px 20px;
+            padding: 30px 18px;
             color: var(--text-muted);
             font-size: 13px;
             border-top: 1px solid var(--border);
-            background-color: var(--surface);
+            background: var(--surface);
         }
 
-        .contact-email {
-            font-family: monospace;
-            background: var(--surface-card);
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-weight: bold;
+        @media (max-width: 600px) {
+            .card { padding: 20px 17px; }
+            header { padding: 38px 16px; }
         }
     </style>
 </head>
+
 <body>
 
 <header>
     <div class="header-content">
-        <div class="app-badge">📱 Official Privacy Policy</div>
+        <div class="app-badge">Official Privacy Policy</div>
         <h1>Clue Photo Resizer</h1>
-        <p class="effective-date">Package: <code>com.cluetech.clueaiphotoresizer</code> • Last Updated: September 26, 2026</p>
+        <p class="effective-date">
+            Package: com.cluetech.clueaiphotoresizer<br>
+            Last Updated: December 4, 2026
+        </p>
     </div>
 </header>
 
 <main>
-    <!-- Summary Card -->
-    <div class="card">
-        <h2>🛡️ Privacy Highlights at a Glance</h2>
-        <p>Your privacy is our utmost priority. <strong>Clue Photo Resizer</strong> is designed with a strict privacy-first architecture:</p>
-        
-        <div class="badge-grid">
-            <div class="badge-card">
-                <h4>🔒 Local-First Processing</h4>
-                <p>Standard resizing, cropping, and format conversions occur 100% locally on your Android device.</p>
+
+    <section class="card">
+        <h2>Privacy Highlights</h2>
+        <p>
+            Clue Photo Resizer is designed to process standard photo editing
+            tasks locally on your Android device. Some optional features,
+            advertising services and backend functions involve network
+            communication as described in this policy.
+        </p>
+
+        <div class="summary-grid">
+            <div class="summary-item">
+                <h3>Local Editing</h3>
+                <p>Standard resizing and image editing are performed on your device.</p>
             </div>
-            <div class="badge-card">
-                <h4>✨ In-Memory Cloud AI</h4>
-                <p>When using AI enhancement, images are processed in-memory and deleted immediately after delivery.</p>
+            <div class="summary-item">
+                <h3>Optional Cloud AI</h3>
+                <p>Images are transmitted to our backend when you choose an AI feature.</p>
             </div>
-            <div class="badge-card">
-                <h4>🚫 Zero Photo Archiving</h4>
-                <p>We never store, sell, train public AI models on, or archive your personal photos on our servers.</p>
+            <div class="summary-item">
+                <h3>No User Account</h3>
+                <p>The app uses a randomly generated client identifier for service usage management.</p>
             </div>
-            <div class="badge-card">
-                <h4>💳 Secure Google Billing</h4>
-                <p>All in-app purchases and subscriptions are handled securely via official Google Play Billing APIs.</p>
+            <div class="summary-item">
+                <h3>Advertising</h3>
+                <p>Google AdMob may process device and advertising-related information.</p>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- 1. Introduction -->
-    <div class="card">
+    <section class="card">
         <h2>1. Introduction</h2>
-        <p>Welcome to <strong>Clue Photo Resizer</strong> ("we", "our", or "us"). This Privacy Policy explains how we collect, use, process, and protect your information when you use the Clue Photo Resizer mobile application on Android.</p>
-        <p>By downloading, installing, or using Clue Photo Resizer, you agree to the collection and use of information in accordance with this policy. If you do not agree with any part of this policy, please do not use our application.</p>
-    </div>
+        <p>
+            This Privacy Policy explains how ClueTech Technology, a technology
+            division of NAMO CONSTRUCTIONS ("we", "our", or "us"), handles
+            information when you use the Clue Photo Resizer Android application.
+        </p>
+        <p>
+            It describes information processed on your device, information
+            transmitted to our backend server, and information that may be
+            processed by third-party services.
+        </p>
+        <p>
+            By using the application, you acknowledge the practices described
+            in this Privacy Policy. If you do not agree with this policy,
+            please discontinue using the application.
+        </p>
+    </section>
 
-    <!-- 2. Data We Collect and How We Use It -->
-    <div class="card">
-        <h2>2. Data Collection & Processing</h2>
+    <section class="card">
+        <h2>2. Photos, Images and Permissions</h2>
 
-        <h3>A. Your Photos and Images</h3>
-        <ul>
-            <li><strong>Local Photo Editing & Resizing:</strong> Standard image scaling, compression, pixel dimension adjustment, aspect ratio cropping, and file format conversions (JPEG, PNG, WEBP) are executed strictly on your local device CPU/GPU. These images never leave your phone.</li>
-            <li><strong>Cloud AI Photo Enhancement (Optional):</strong> When you choose to use our optional AI super-resolution and clarity enhancement features, the selected image is transmitted over secure HTTPS (TLS 1.3) encryption to our dedicated API server. The image is processed exclusively in transient RAM memory to enhance quality and is immediately purged from temporary buffers once the enhanced image is returned to your device. We do <strong>not</strong> retain or store copies of your photos.</li>
-        </ul>
+        <h3>A. Local Photo Editing</h3>
+        <p>
+            Standard resizing, scaling, compression, cropping and supported
+            image conversion operations are performed locally on your Android
+            device.
+        </p>
+        <p>
+            The currently supported local export formats are JPEG and PNG.
+            Images selected for ordinary local editing are processed on your
+            device and are not uploaded to our server for those local operations.
+        </p>
 
-        <div class="highlight-box">
-            <strong>Photo Privacy Guarantee:</strong> Your uploaded photos are never saved to permanent disk storage on our servers, never shared with third parties, and never used to train public machine learning datasets.
+        <h3>B. Optional Cloud AI Processing</h3>
+        <p>
+            When you voluntarily use an AI enhancement feature, the selected
+            image is transmitted over HTTPS to our backend API for processing.
+            The app currently sends the image as JPEG data. The upload size
+            limit is 20 MB.
+        </p>
+        <p>
+            The request may also include a randomly generated client identifier
+            and feature-related settings, such as enhancement type and intensity.
+        </p>
+        <p>
+            Our backend processes the uploaded image for the requested operation.
+            Uploaded files may be held in temporary request-processing buffers.
+            Depending on upload size and server implementation, temporary
+            buffering may involve temporary disk storage as well as memory.
+        </p>
+        <p>
+            The application backend source code does not implement a permanent
+            photo library or an intentional permanent archive of uploaded
+            images. However, we do not claim that every temporary copy is
+            exclusively held in RAM or that all infrastructure-level temporary
+            data is immediately erased in every circumstance.
+        </p>
+        <p>
+            Our current backend implementation does not integrate a separate
+            third-party AI provider for this image-processing operation and
+            does not include code that uses uploaded images to train public
+            machine-learning models.
+        </p>
+
+        <div class="highlight">
+            <strong>Important:</strong>
+            Only select and upload images to Cloud AI processing when you are
+            comfortable transmitting those images to our backend server.
         </div>
 
-        <h3>B. Camera Permission (<code>android.permission.CAMERA</code>)</h3>
-        <p>The app requests camera access exclusively when you tap the "Take Photo" button to capture an image for immediate resizing or editing. Camera access is strictly user-initiated, operates in real-time, and never captures images or video in the background.</p>
+        <h3>C. Camera Permission</h3>
+        <p>
+            The app requests camera permission when you choose the "Take Photo"
+            feature. Camera access is used to capture an image for editing.
+            Captured images may be placed temporarily in the app's private
+            cache for processing. The app does not use the camera for
+            background recording.
+        </p>
 
-        <h3>C. Device Storage & Media Access</h3>
-        <p>Clue Photo Resizer utilizes modern Android Photo Picker APIs and the system <code>MediaStore</code> (Scoped Storage) to allow you to select photos and save resized images to your device's <code>Pictures/Clue Photo Resizer</code> folder. The app only accesses files you explicitly pick.</p>
+        <h3>D. Photo Selection and Device Storage</h3>
+        <p>
+            The app uses Android's photo selection facilities so you can choose
+            images for editing. It accesses the images you select for the
+            requested operation.
+        </p>
+        <p>
+            When you save an edited image, it may be written to your device's
+            Pictures/Clue Photo Resizer folder or another location selected
+            through Android's storage interface.
+        </p>
+        <p>
+            Saved images remain under your device's control. Clearing the
+            app's editing history does not delete images that you previously
+            saved to your Gallery or other storage locations.
+        </p>
+    </section>
 
-        <h3>D. Anonymous Client Identifier</h3>
-        <p>To manage free tier daily AI enhancement credits (e.g., 3 free AI enhancements per day) and prevent service abuse without requiring you to create an account or provide personal email addresses, the app generates a random, anonymous UUID stored locally in your device's private app storage.</p>
-    </div>
-
-    <!-- 3. Third-Party Services & Monetization -->
-    <div class="card">
-        <h2>3. Third-Party Services & Monetization</h2>
-        <p>We integrate trusted third-party SDKs that may collect technical information in compliance with Google Play Developer Program policies:</p>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>Service Provider</th>
-                    <th>Purpose</th>
-                    <th>Data Handled</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td><strong>Google Play Billing</strong></td>
-                    <td>In-app purchases ("Remove Ads" & Pro Subscriptions)</td>
-                    <td>Purchase tokens, transaction identifiers, and order status via encrypted Google Play APIs.</td>
-                </tr>
-                <tr>
-                    <td><strong>Google AdMob (Mobile Ads)</strong></td>
-                    <td>Banner, Interstitial, and Rewarded Ads for free users</td>
-                    <td>Device advertising identifier (AAID), diagnostic metrics, and ad interaction signals.</td>
-                </tr>
-                <tr>
-                    <td><strong>Android Jetpack & OS Services</strong></td>
-                    <td>Core application lifecycle & local database</td>
-                    <td>Local Room database storage for your editing history (stored 100% on your device).</td>
-                </tr>
-            </tbody>
-        </table>
-
-        <h3>Ad Removal & Pro Upgrade</h3>
-        <p>Users who purchase the "Remove Ads" one-time product or subscribe to Pro enjoy an entirely ad-free experience. Upon successful purchase confirmation, all AdMob banner, interstitial, and promotional ad requests are completely disabled.</p>
-    </div>
-
-    <!-- 4. Data Retention & Deletion -->
-    <div class="card">
-        <h2>4. Data Retention & User Control</h2>
+    <section class="card">
+        <h2>3. Identifiers and Backend Usage Information</h2>
+        <p>
+            The app generates a random UUID-style client identifier and stores
+            it in private app storage. You do not need to create an account
+            or provide an email address to use this identifier.
+        </p>
+        <p>
+            The identifier is sent to our backend for service functions such
+            as daily usage management, AI enhancement requests and billing
+            status checks.
+        </p>
+        <p>
+            Our backend source code stores daily usage information in a
+            database. This may include:
+        </p>
         <ul>
-            <li><strong>Local Edit History:</strong> Your saved resize history is stored locally in an on-device SQLite/Room database. You can clear this history anytime in the app under <em>History &rarr; Clear All</em>.</li>
-            <li><strong>Complete Data Erasure:</strong> Because we do not maintain user accounts or cloud photo libraries, uninstalling the app or clearing the app data via Android Settings instantly deletes all local preferences, client identifiers, and cached thumbnails from your device.</li>
+            <li>Client identifier.</li>
+            <li>Usage date and daily usage count.</li>
+            <li>Pro status information.</li>
+            <li>Last usage timestamp.</li>
         </ul>
-    </div>
+        <p>
+            The current backend implementation does not provide an automatic
+            deletion schedule or an in-app endpoint for deleting these
+            server-side usage records. Therefore, uninstalling the app or
+            clearing local app data does not delete records already stored
+            on the backend.
+        </p>
+    </section>
 
-    <!-- 5. Security Measures -->
-    <div class="card">
-        <h2>5. Information Security</h2>
-        <p>We employ industry-standard security protocols to protect data during transmission and processing:</p>
+    <section class="card">
+        <h2>4. Server Logs and Technical Information</h2>
+        <p>
+            When your device communicates with our backend, the server and
+            its hosting infrastructure may process technical information
+            required to handle requests, maintain security and diagnose errors.
+        </p>
+        <p>This information may include:</p>
         <ul>
-            <li>All network communications between the app and our AI processing engine are encrypted using Transport Layer Security (TLS 1.2 / TLS 1.3).</li>
-            <li>Server-side receipt verification uses cryptographically signed purchase tokens verified directly with Google Play developer endpoints.</li>
+            <li>IP address visible to the server or hosting proxy.</li>
+            <li>Request timestamps and API endpoint information.</li>
+            <li>Client identifier and requested feature information.</li>
+            <li>Uploaded image byte size and processing status.</li>
+            <li>Technical error details and diagnostic logs.</li>
         </ul>
-    </div>
+        <p>
+            Backend application logs may include client identifiers,
+            enhancement settings, product identifiers, file sizes and
+            diagnostic information.
+        </p>
+        <p>
+            Actual production hosting, proxy and access-log retention settings
+            may vary. We cannot state a fixed retention period for all
+            infrastructure logs in this policy.
+        </p>
+    </section>
 
-    <!-- 6. Children's Privacy -->
-    <div class="card">
-        <h2>6. Children's Privacy (COPPA Compliance)</h2>
-        <p>Our application is not directed toward children under the age of 13. We do not knowingly collect or solicit personally identifiable information from children. If we discover that a child under 13 has provided personal information, we will immediately take steps to remove such information.</p>
-    </div>
+    <section class="card">
+        <h2>5. Third-Party Services and Advertising</h2>
+        <p>
+            The application integrates Google Mobile Ads SDK for advertising.
+            Third-party services may process information according to their
+            own privacy policies and applicable settings.
+        </p>
 
-    <!-- 7. Changes to This Policy -->
-    <div class="card">
-        <h2>7. Updates to This Privacy Policy</h2>
-        <p>We may update our Privacy Policy periodically to reflect app enhancements or legal obligations. When changes occur, the updated policy will be published within the app and on this webpage with a revised "Last Updated" timestamp.</p>
-    </div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Purpose</th>
+                        <th>Possible Information</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Google AdMob</td>
+                        <td>Banner, interstitial and rewarded advertising</td>
+                        <td>Advertising identifier where available, device and app information, IP address, diagnostic information, ad impressions and interaction signals.</td>
+                    </tr>
+                    <tr>
+                        <td>Google Play Services</td>
+                        <td>Android platform and app-related services</td>
+                        <td>Information required by the relevant Google service and device configuration.</td>
+                    </tr>
+                    <tr>
+                        <td>Android OS and Jetpack</td>
+                        <td>Local application functionality and database</td>
+                        <td>Locally stored editing history and application data.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
 
-    <!-- 8. Contact Us -->
-    <div class="card">
-        <h2>8. Contact & Developer Information</h2>
-        <p>If you have any questions, concerns, or feedback regarding this Privacy Policy or our data practices, please contact us:</p>
+        <p>
+            Google may process information for advertising delivery, fraud
+            prevention, measurement and related purposes, subject to your
+            Android device settings and Google's policies.
+        </p>
+        <p>
+            For more information, see
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+                Google's Privacy Policy
+            </a>.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>6. In-App Purchases and Billing</h2>
+        <p>
+            The application contains Google Play Billing integration
+            components. However, paid products such as Pro subscriptions
+            and Remove Ads are not currently available for purchase because
+            the required backend purchase verification configuration is
+            not enabled.
+        </p>
+        <p>
+            The backend currently rejects purchase verification when the
+            required configuration is unavailable. Therefore, this policy
+            does not represent that paid purchases or subscriptions are
+            currently active.
+        </p>
+        <p>
+            If paid products are enabled in a future release, purchases will
+            be handled through Google Play Billing. Google Play handles
+            payment card and payment account information; the app does not
+            directly collect your complete card or bank account details.
+        </p>
+        <p>
+            Any future changes to billing functionality or related data
+            processing will be reflected in this policy as appropriate.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>7. Local History and Data Retention</h2>
+
+        <h3>A. Local Editing History</h3>
+        <p>
+            The app stores editing history information in a local Room
+            database on your Android device. This history may include
+            information such as image references and editing metadata.
+        </p>
+        <p>
+            You can use the app's History section to clear saved history
+            entries. Clearing history removes the relevant local database
+            records; it does not delete exported images from your Gallery.
+        </p>
+
+        <h3>B. App Data and Uninstallation</h3>
+        <p>
+            Clearing app data or uninstalling the app generally removes
+            locally stored application data from the device. However,
+            Android backup or device-transfer features may restore some
+            application data depending on your device settings.
+        </p>
+        <p>
+            Clearing app data or uninstalling the app does not automatically
+            delete backend usage records or server logs already created.
+        </p>
+
+        <h3>C. Server-Side Retention</h3>
+        <p>
+            Backend daily usage records are stored in a server-side database.
+            The current backend source code does not implement an automatic
+            deletion period for these records or a user-facing deletion
+            endpoint. Server and infrastructure log retention depends on
+            the applicable hosting configuration.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>8. Information Security</h2>
+        <p>
+            The production app configuration requires HTTPS for communication
+            with the configured API endpoint. Cleartext network traffic is
+            disabled in the release configuration.
+        </p>
+        <p>
+            We take reasonable technical measures in the application and
+            backend to protect information during transmission and processing.
+            However, no internet transmission or electronic storage method
+            can be guaranteed to be completely secure.
+        </p>
+        <p>
+            The actual TLS protocol versions, hosting infrastructure security,
+            server access controls and operational retention settings depend
+            on the live production server configuration.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>9. Children's Privacy</h2>
+        <p>
+            Clue Photo Resizer is not specifically directed toward children
+            under the age of 13. We do not knowingly request children to
+            provide personal information.
+        </p>
+        <p>
+            If you believe that a child has provided personal information
+            through the application, please contact us using the details
+            below so that we can review the concern.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>10. Your Privacy Choices and Requests</h2>
+        <p>
+            You can choose whether to use optional Cloud AI features.
+            Standard local editing can be performed without uploading
+            images for Cloud AI processing.
+        </p>
+        <p>
+            You can clear local editing history through the app's History
+            section. You can also manage app permissions, advertising
+            settings and Android backup settings through your device.
+        </p>
+        <p>
+            For privacy questions or requests relating to information
+            handled by us, contact us at the email address below. Please
+            understand that the current backend does not provide an
+            automated user-facing mechanism for deleting server-side
+            usage records.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>11. Changes to This Privacy Policy</h2>
+        <p>
+            We may update this Privacy Policy when application features,
+            data practices or applicable requirements change.
+        </p>
+        <p>
+            Updated versions will be published on this webpage with a
+            revised "Last Updated" date. Please review this page periodically.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>12. Contact and Developer Information</h2>
+        <p>
+            If you have questions, concerns or privacy-related requests,
+            you can contact the developer using the following details:
+        </p>
         <ul>
-            <li><strong>Developer:</strong> Clue Tech Team</li>
-            <li><strong>Email:</strong> <span class="contact-email">tanaji.bhapkar07@gmail.com</span></li>
-            <li><strong>Application:</strong> Clue Photo Resizer (<code>com.cluetech.clueaiphotoresizer</code>)</li>
+            <li><strong>Technology Brand:</strong> ClueTech Technology</li>
+            <li><strong>Business Name:</strong> NAMO CONSTRUCTIONS</li>
+            <li><strong>Developer Contact Email:</strong>
+                <a href="mailto:tanaji.bhapkar07@gmail.com">tanaji.bhapkar07@gmail.com</a>
+            </li>
+            <li><strong>Website:</strong>
+                <a href="https://www.namoconstructions.in/" target="_blank" rel="noopener noreferrer">
+                    https://www.namoconstructions.in/
+                </a>
+            </li>
+            <li><strong>Application:</strong> Clue Photo Resizer</li>
+            <li><strong>Package Name:</strong> com.cluetech.clueaiphotoresizer</li>
         </ul>
-    </div>
+        <p>
+            <strong>Privacy Policy URL:</strong><br>
+            <a href="https://tanajibhapkar07-cmd.github.io/Clue-Ai-Photo-Resizer-privicy-policy/" target="_blank" rel="noopener noreferrer">
+                https://tanajibhapkar07-cmd.github.io/Clue-Ai-Photo-Resizer-privicy-policy/
+            </a>
+        </p>
+    </section>
+
 </main>
 
 <footer>
-    <p>&copy; 2026 Clue Photo Resizer. All rights reserved.</p>
-    <p>Compliant with Google Play Developer Program Policies and General Data Protection Regulations.</p>
+    <p>&copy; 2026 ClueTech Technology / NAMO CONSTRUCTIONS.</p>
+    <p>Clue Photo Resizer. All rights reserved.</p>
+    <p>This policy describes the application's current data practices as understood from its implementation.</p>
 </footer>
 
 </body>
